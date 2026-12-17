@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "randomdrop",
+  "version": "1.0.0",
+  "name": "Random Drop",
+  "description": "Выброшенный предмет превращается в случайный.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.randomdrop.RandomDrop"] },
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
